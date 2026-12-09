@@ -7,6 +7,7 @@ I work hands-on with **Windows Server**, **Cisco networking** (CCNA track) and *
 
 ---
 
+
 ### 🛠️ Tech Stack
 
 **Windows Server**
@@ -21,7 +22,6 @@ TCP/IP · IPv4/IPv6 · Subnetting · DHCP · VLAN / Inter-VLAN · OSPF · EIGRP 
 ![Linux](https://img.shields.io/badge/Debian-A81D33?style=flat&logo=debian&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows_10/11-0078D6?style=flat&logo=windows&logoColor=white)
 ![VMware](https://img.shields.io/badge/VMware-607078?style=flat&logo=vmware&logoColor=white)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=flat&logo=virtualbox&logoColor=white)
 
 **Scripting**
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat&logo=powershell&logoColor=white)

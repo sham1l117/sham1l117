@@ -30,7 +30,6 @@ TCP/IP · IPv4/IPv6 · Subnetting · DHCP · VLAN / Inter-VLAN · OSPF · EIGRP 
 **Databases**
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-T-SQL
 
 **Monitoring & Tools**
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white)

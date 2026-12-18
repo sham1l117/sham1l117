@@ -6,10 +6,6 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=620&lines=Sysadmin+today%2C+DevOps+tomorrow;Linux+%7C+Networking+%7C+Windows+Server;Learning+Git%2C+Docker+and+CI%2FCD" alt="Typing animation">
-</p>
-
-<p align="center">
   <a href="https://www.linkedin.com/in/shamil-allahveranov"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 

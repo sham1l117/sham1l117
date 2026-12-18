@@ -11,7 +11,7 @@ I work hands-on with **Windows Server**, **Cisco networking** (CCNA track) and *
 
 **Windows Server**
 ![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=flat&logo=windows&logoColor=white)
-AD DS · DNS · Group Policy · RDS · AD CS
+AD DS · DNS · Group Policy 
 
 **Networking**
 ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=flat&logo=cisco&logoColor=white)
